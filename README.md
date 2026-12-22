@@ -1,17 +1,17 @@
-# envguard-lite
+# envtype-lite
 
 Validate and type process.env in one call. Shows every problem at once. Zero dependencies.
 
 Zero dependencies. ESM, with TypeScript types. Node 18+.
 
 ```sh
-npm install envguard-lite
+npm install envtype-lite
 ```
 
 ## Usage
 
 ```js
-import env from "envguard-lite";
+import env from "envtype-lite";
 
 const config = env({
   PORT: { type: "int", default: 3000 },

@@ -1,5 +1,5 @@
 {
-  "name": "envguard-lite",
+  "name": "envtype-lite",
   "version": "1.0.0",
   "description": "Validate and type process.env in one call. Shows every problem at once. Zero dependencies.",
   "type": "module",
@@ -11,8 +11,8 @@
   "keywords": ["env","dotenv","validation","config","environment","process.env","typescript"],
   "author": "Ahmad Hassan Khan",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/envguard-lite.git" },
-  "homepage": "https://github.com/mrahmadhassankhan/envguard-lite#readme",
-  "bugs": { "url": "https://github.com/mrahmadhassankhan/envguard-lite/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/envtype-lite.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/envtype-lite#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/envtype-lite/issues" },
   "engines": { "node": ">=18" }
 }
